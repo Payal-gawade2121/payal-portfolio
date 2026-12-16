@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payal Gawade — Backend Developer</title>
+<meta name="claude:search" content="A dark single-page developer portfolio for a Python backend and data engineer, opening with a portrait and typed role titles. Visitors read an introduction, browse grouped technical skills, follow a career timeline and open featured projects including a live restaurant ordering platform and a 3D browser game. Near-black and deep green palette with terracotta and peach accents with an animated data-pipeline illustration. Also known as a personal website, resume site or developer CV page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#17191A;--sand:#273231;--rose:#AD6E54;--rose-d:#EEC5A0;--lilac:#EEC5A0;--ink:#F4E6D8;--mute:#b4aaa0;--dim:#7d766f;--line:rgba(238,197,160,.14);--card:#1f2526}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-weight:400;margin:0;line-height:1.05}
+h2{font:400 clamp(38px,5vw,56px)/1.05 "Instrument Serif",Georgia,serif;letter-spacing:-.01em}
+h2 i{color:var(--rose)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+section{padding:clamp(72px,10vw,128px) 0}
+.lede{color:var(--mute);max-width:62ch;margin:18px 0 0;font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:500;font-size:15px;border:1px solid transparent;transition:transform .2s,background .2s,border-color .2s,box-shadow .2s;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--lilac);color:#17191A}.btn.pri:hover{box-shadow:0 12px 28px -10px rgba(238,197,160,.45)}
+.btn.rose{background:var(--rose);color:#fff}.btn.rose:hover{background:#c27c60}
+.btn.sec{border-color:var(--line);background:var(--card);color:var(--ink)}.btn.sec:hover{border-color:var(--rose)}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{padding:6px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13.5px;color:var(--ink)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.s{background:rgba(23,25,26,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.logo{font:400 26px "Instrument Serif",serif;display:flex;align-items:center;gap:10px}
+.logo b{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:var(--rose);font:600 13px Inter;color:#fff}
+.links{display:flex;gap:2px}
+.links a{padding:8px 14px;border-radius:999px;color:var(--mute);font-size:14px;transition:color .2s,background .2s}
+.links a:hover{color:var(--ink);background:var(--sand)}
+@media(max-width:860px){.links{display:none}}
+</style>
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top"><b>PG</b>Payal Gawade</a>
+  <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
+  <a class="btn pri" href="#contact" style="min-height:40px;padding:0 18px;font-size:14px">Let’s talk</a>
+</div></nav>
+
+<style>
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:110px 0 70px;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-12%;top:-10%;width:70vw;height:120%;background:radial-gradient(closest-side,rgba(238,197,160,.32),transparent),radial-gradient(closest-side at 30% 70%,rgba(173,110,84,.22),transparent);pointer-events:none}
+.hgrid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(36px,6vw,88px);align-items:center}
+.hi{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 12px;border:1px solid var(--line);background:var(--card);border-radius:999px;font-size:13.5px;color:var(--mute)}
+.hi i{width:8px;height:8px;border-radius:50%;background:#3fae6a;box-shadow:0 0 0 0 rgba(63,174,106,.5);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(63,174,106,0)}100%{box-shadow:0 0 0 0 rgba(63,174,106,0)}}
+.hello{margin:26px 0 6px;font:400 clamp(22px,2.4vw,28px) "Instrument Serif",serif;color:var(--mute)}
+.hero h1{font:400 clamp(52px,7.6vw,104px)/.95 "Instrument Serif",Georgia,serif;letter-spacing:-.025em}
+.hero h1 i{color:var(--lilac)}
+.typed{margin-top:22px;font:500 clamp(18px,2vw,22px) "JetBrains Mono",monospace;color:var(--ink);min-height:1.6em;display:flex;align-items:center;gap:2px;flex-wrap:wrap}
+.typed .p{color:var(--rose)}
+.typed .car{display:inline-block;width:.6ch;height:1.15em;background:var(--lilac);margin-left:2px;animation:blink 1s steps(1) infinite;vertical-align:middle}
+@keyframes blink{50%{opacity:0}}
+.hero .lede{font-size:17.5px;max-width:54ch}
+.dets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--line);font-size:15px;color:var(--mute);max-width:560px}
+.dets div{display:flex;align-items:center;gap:10px}
+.dets svg{width:17px;height:17px;color:var(--rose);flex:none}
+.dets a:hover{color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+@media(max-width:560px){.dets{grid-template-columns:minmax(0,1fr)}}
+/* photo */
+.ph{position:relative;justify-self:center;width:min(100%,440px)}
+.frame{position:relative;aspect-ratio:4/5;border-radius:220px 220px 28px 28px;overflow:hidden;background:var(--sand);box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(238,197,160,.18)}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.ring{position:absolute;inset:-18px -18px auto auto;width:120px;height:120px;border-radius:50%;border:1.5px dashed var(--rose);animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.blob{position:absolute;left:-34px;bottom:60px;width:130px;height:130px;border-radius:50%;background:var(--lilac);filter:blur(2px);opacity:.75;z-index:-1}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:16px;background:rgba(39,50,49,.92);backdrop-filter:blur(8px);border:1px solid var(--line);box-shadow:0 16px 32px -18px rgba(23,25,26,.45);font-size:13.5px;animation:float 6s ease-in-out infinite}
+.chip{color:var(--ink)}.chip b{font-weight:600}.chip small{display:block;color:var(--mute);font-size:12px}
+.chip .d{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font:600 12px "JetBrains Mono",monospace}
+.c1{left:-40px;top:16%}.c1 .d{background:var(--rose)}
+.c2{right:-30px;bottom:14%;animation-delay:-3s}.c2 .d{background:#273231}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(max-width:940px){.hgrid{grid-template-columns:minmax(0,1fr)}.ph{order:-1;width:min(78%,360px)}.c1{left:-20px}.c2{right:-16px}}
+</style>
+<header class="hero" id="top">
+  <div class="shapes" aria-hidden="true">
+    <svg class="sh s1" viewBox="0 0 40 40"><path d="M20 2v36M2 20h36M7 7l26 26M33 7 7 33" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <svg class="sh s2" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    <svg class="sh s3" viewBox="0 0 40 40"><path d="M20 4v32M4 20h32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+    <span class="sh s4">&lt;/&gt;</span><span class="sh s5">{ }</span><span class="sh s6">SELECT *</span>
+  </div>
+  <div class="wrap hgrid">
+  <div>
+    <span class="hi" id="avail" hidden><i></i><span id="availText"></span></span>
+    <p class="hello">Hi, I’m</p>
+    <h1>Payal Chandrakant <i>Gawade</i></h1>
+    <div class="typed" aria-label="Python Backend Developer, Data Engineer, API Developer, Cloud and AWS"><span class="p">&gt;</span>&nbsp;<span id="typed">Python Backend Developer</span><span class="car"></span></div>
+    <p class="lede">I build reliable backend systems and data pipelines — REST APIs, ETL on high-volume data, PostgreSQL and Elasticsearch, Stripe and Cashfree payments, deployed on AWS.</p>
+    <div class="dets">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Pune, Maharashtra, India</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Backend Developer · YMG Legal</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:payalgawade62@gmail.com">payalgawade62@gmail.com</a></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>MCA · SPPU (pursuing)</div>
+    </div>
+    <div class="cta">
+      <a class="btn pri" href="#work">Explore my work <span aria-hidden="true">→</span></a>
+      <a class="btn sec" id="resumeBtn" href="Payal_Gawade_Resume.pdf" download>Download resume <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg></a>
+      <a class="btn sec" href="https://linkedin.com/in/payal-gawade" target="_blank" rel="noopener" aria-label="LinkedIn" style="padding:0 15px"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 2.9V21H9z"/></svg></a>
+      <a class="btn sec" href="https://github.com/Payalgawade2121" target="_blank" rel="noopener" aria-label="GitHub" style="padding:0 15px"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.3 18.3 4.6 18.3 4.6c.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+    </div>
+  </div>
+  <div class="ph rv">
+    <div class="blob"></div>
+    <div class="frame"><img src="payal.jpg" alt="Portrait of Payal Gawade" width="900" height="900"></div>
+    <div class="chip c1"><span class="d">py</span><div><b>Django · FastAPI</b><small>APIs in production</small></div></div>
+    <div class="chip c2"><span class="d">ETL</span><div><b>Postgres → ES</b><small>data pipelines</small></div></div>
+  </div>
+</div></header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px)}
+.about p{color:var(--mute);font-size:17px;margin:0 0 18px;max-width:62ch}
+.about p strong{color:var(--ink);font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:34px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;transition:transform .3s}
+.facts div:hover{transform:translateY(-3px)}
+.facts div:nth-child(1){background:var(--rose);color:#fff;border:0}.facts div:nth-child(1) span{color:rgba(255,255,255,.85)}
+.facts div:nth-child(4){background:var(--lilac);border:0;color:#17191A}.facts div:nth-child(4) span{color:#3b2f28}
+.facts b{display:block;font:400 32px/1.1 "Instrument Serif",serif}
+.facts span{color:var(--mute);font-size:14px}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="wrap about">
+  <div class="rv">
+    <h2>Backend engineer with a <i>data</i> mindset</h2>
+    <div class="facts">
+      <div><b>~2 years</b><span>building production backends</span></div>
+      <div><b>Pune</b><span>Maharashtra, India</span></div>
+      <div><b>Stripe · Cashfree</b><span>payment integrations shipped</span></div>
+      <div><b>AWS</b><span>EC2 · S3 · Amplify</span></div>
+    </div>
+    <div class="term" aria-label="Code sample showing a FastAPI endpoint">
+      <div class="tb"><i></i><i></i><i></i><span>api/orders.py</span></div>
+      <pre id="code"></pre>
+    </div>
+  </div>
+  <div class="rv">
+    <p>I’m a Python backend developer who likes the parts of a product people never see but always feel — the <strong>data pipeline</strong> that keeps search fast, the <strong>API</strong> that never drops a webhook, the <strong>schema</strong> that still holds up at ten times the volume.</p>
+    <p>At Valasys Media, a B2B sales-intelligence product company, I built the <strong>ETL pipeline</strong> that pulls Bombora intent data, transforms it and loads it into <strong>PostgreSQL and Elasticsearch</strong>. I tuned queries and indexes for high-volume data, moved heavy work onto <strong>Celery and Redis</strong> workers, integrated Salesforce, HubSpot and Zoho, led a multi-month <strong>Stripe</strong> integration, and delivered the <strong>Cashfree</strong> payment flow for the FanCrew project.</p>
+    <p>Today at YMG Legal I own the company’s <strong>MongoDB</strong> data layer, build its <strong>Node.js</strong> REST services and run every site’s deployment on <strong>AWS Amplify</strong>. I care about ownership: shipping, monitoring and fixing what I build.</p>
+  </div>
+</div></section>
+
+<style>
+#skills{background:var(--sand)}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:48px}
+.skc{position:relative;padding:26px;border-radius:22px;background:var(--bg);border:1px solid var(--line);transition:transform .3s,box-shadow .3s;overflow:hidden}
+.skc::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--x,50%) var(--y,0%),rgba(238,197,160,.28),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.skc:hover{transform:translateY(-4px);box-shadow:0 24px 40px -24px rgba(0,0,0,.6);border-color:rgba(238,197,160,.3)}.skc:hover::before{opacity:1}
+.skc .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--rose);color:#fff;margin-bottom:18px;position:relative}
+.skc:nth-child(even) .ic{background:var(--lilac);color:#17191A}
+.skc .ic svg{width:20px;height:20px}
+.skc h3{font:600 17px Inter;margin-bottom:16px;position:relative}
+.skc .tags{position:relative}
+@media(max-width:980px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills"><div class="wrap">
+  <div class="rv"><h2>Technical <i>toolkit</i></h2><p class="lede">The stack I use day to day to design, build, integrate and ship backend systems.</p></div>
+  <div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+.tl{position:relative;margin-top:56px;display:grid;gap:22px}
+.tl::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--rose),var(--lilac) 60%,transparent)}
+.job{position:relative;padding-left:52px}
+.job::before{content:"";position:absolute;left:4px;top:32px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--rose)}
+.jc{border:1px solid var(--line);border-radius:22px;background:var(--card);padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(18px,4vw,48px);transition:box-shadow .3s,transform .3s}
+.jc:hover{box-shadow:0 24px 40px -26px rgba(23,25,26,.4);transform:translateY(-2px)}
+.jc h3{font:400 30px/1.1 "Instrument Serif",serif}
+.jc .co{color:var(--rose-d);font-weight:600;margin-top:8px}
+.jc .when{color:var(--mute);font-size:14px;margin-top:4px}
+.now{display:inline-block;margin-top:12px;padding:3px 11px;border-radius:999px;background:var(--lilac);color:#17191A;font-size:12.5px;font-weight:500}
+.jc ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.jc li{position:relative;padding-left:22px;color:var(--mute)}
+.jc li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:2px;border-radius:2px;background:var(--rose)}
+.sub{margin-top:18px;padding:18px 20px;border-radius:16px;background:var(--bg);border:1px dashed rgba(173,110,84,.5)}
+.sub b{display:block;font-weight:600;margin-bottom:6px}
+.sub b small{font-weight:500;color:var(--rose-d);font-size:12.5px;margin-left:8px}
+.sub p{margin:0;color:var(--mute);font-size:15px}
+.jc .tags{margin-top:18px}
+@media(max-width:760px){.jc{grid-template-columns:minmax(0,1fr)}.job{padding-left:40px}}
+</style>
+<section id="experience"><div class="wrap">
+  <div class="rv"><h2>Where I’ve <i>built</i></h2><p class="lede">Product companies and real production systems — APIs, data, payments and cloud.</p></div>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+#work{background:var(--sand);color:var(--ink)}
+#work h2 i{color:var(--lilac)}#work .lede{color:var(--mute)}
+.proj{display:grid;gap:22px;margin-top:56px}
+.pc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-radius:28px;background:var(--bg);border:1px solid var(--line);color:var(--ink);overflow:hidden;transition:transform .3s}
+.pc:hover{transform:translateY(-4px)}
+.pc.rev{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.pc.rev .pv{order:2}
+.pv{position:relative;min-height:330px;background:#EEC5A0;overflow:hidden}
+.pv svg{width:100%;height:100%;position:absolute;inset:0}
+.pb{padding:clamp(24px,4vw,44px);display:flex;flex-direction:column}
+.pk2{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.pk2 span{font-size:12.5px;padding:4px 11px;border-radius:999px;background:var(--sand);color:var(--ink);font-weight:500}
+.pk2 span.live{background:rgba(74,222,128,.12);color:#86dba3}.pk2 span.ft{background:var(--rose);color:#fff}
+.pb h3{font:400 clamp(30px,3.4vw,42px)/1.05 "Instrument Serif",serif}
+.pb p{color:var(--mute);margin:14px 0 0}
+.pb ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px;color:var(--mute);font-size:15px}
+.pb li{padding-left:22px;position:relative}.pb li::before{content:"";position:absolute;left:0;top:.75em;width:10px;height:2px;border-radius:2px;background:var(--rose)}
+.pb .tags{margin-top:22px}
+.pa{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:28px}
+.pc.feat{box-shadow:0 0 0 2px var(--lilac)}
+.flow{stroke-dasharray:4 7;animation:dash 1.4s linear infinite}@keyframes dash{to{stroke-dashoffset:-22}}
+@media(max-width:900px){.pc,.pc.rev{grid-template-columns:minmax(0,1fr)}.pc.rev .pv{order:0}.pv{min-height:260px}}
+</style>
+<section id="work"><div class="wrap">
+  <div class="rv"><h2>Featured <i>work</i></h2><p class="lede">Live products and production systems — with links wherever they’re public.</p></div>
+  <div class="proj" id="proj"></div>
+</div></section>
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:48px}
+.ec{padding:30px;border:1px solid var(--line);border-radius:22px;background:var(--card);transition:transform .3s}
+.ec:hover{transform:translateY(-3px)}
+.ec .yr{color:var(--rose-d);font-size:14px;font-weight:600}
+.ec h3{font:400 32px/1.1 "Instrument Serif",serif;margin:10px 0 6px}
+.ec p{margin:0;color:var(--mute)}
+.cert{margin-top:16px;color:var(--mute);font-size:15px;padding:20px 24px;border:1px dashed rgba(173,110,84,.5);border-radius:16px}
+.cert b{color:var(--ink);font-weight:600}
+@media(max-width:700px){.edu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="education"><div class="wrap">
+  <div class="rv"><h2><i>Education</i></h2></div>
+  <div class="edu">
+    <div class="ec rv"><div class="yr">2025 – Present</div><h3>Master of Computer Applications</h3><p>Savitribai Phule Pune University, Pune</p><span class="now">Pursuing</span></div>
+    <div class="ec rv"><div class="yr">2022 – 2025</div><h3>Bachelor of Computer Applications</h3><p>Dr. D.Y. Patil International University, Pune</p></div>
+  </div>
+  <div class="cert rv"><b>Certifications</b> — Python (Disha Computer Institute) · AWS Cloud Practitioner coursework</div>
+</div></section>
+
+<style>
+.ct{position:relative;text-align:center;border-radius:36px;padding:clamp(48px,8vw,96px) clamp(20px,5vw,64px);background:var(--rose);color:#fff;overflow:hidden}
+.ct::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--lilac);opacity:.55;right:-120px;top:-160px;filter:blur(10px)}
+.ct::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:var(--sand);opacity:.25;left:-100px;bottom:-140px}
+.ct>*{position:relative;z-index:1}
+.ct h2{font-size:clamp(42px,6vw,76px)}.ct h2 i{color:#17191A}
+.ct .lede{margin:18px auto 0;color:rgba(255,255,255,.9)}
+.ct .cta{justify-content:center}
+.ct .btn.sec{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff}.ct .btn.sec:hover{background:rgba(255,255,255,.24)}
+.copy{margin-top:18px;font-size:14px;min-height:20px}
+footer{padding:36px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:28px}
+footer a:hover{color:var(--rose-d)}
+</style>
+<section id="contact" style="padding-top:24px"><div class="wrap">
+  <div class="ct rv">
+    <h2>Have a backend to <i>build?</i></h2>
+    <p class="lede">I’m open to backend, Python and data-engineering roles. Based in Pune and happy to work from office.</p>
+    <div class="cta">
+      <a class="btn pri" href="mailto:payalgawade62@gmail.com">payalgawade62@gmail.com</a>
+      <button class="btn sec" id="copyBtn" type="button">Copy email</button>
+      <a class="btn sec" href="https://linkedin.com/in/payal-gawade" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+    <div class="copy" id="copyMsg" aria-live="polite"></div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Payal Chandrakant Gawade</span><span><a href="https://github.com/Payalgawade2121" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/payal-gawade" target="_blank" rel="noopener">LinkedIn</a> · <a href="#top">Back to top ↑</a></span></div></footer>
+
+<div class="prog" id="prog"></div>
+<div class="cur" id="cur" aria-hidden="true"></div>
+<a class="totop" id="totop" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg></a>
+<style>
+.prog{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--rose),var(--lilac));z-index:40}
+.cur{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:1.5px solid var(--lilac);border-radius:50%;pointer-events:none;z-index:50;opacity:0;transition:width .25s,height .25s,margin .25s,background .25s,opacity .3s;mix-blend-mode:difference}
+.cur.on{opacity:.9}.cur.big{width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(238,197,160,.15)}
+@media (hover:none),(pointer:coarse){.cur{display:none}}
+.totop{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--lilac);color:#17191A;z-index:30;opacity:0;transform:translateY(16px);transition:opacity .3s,transform .3s;pointer-events:none}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+/* hero shapes */
+.shapes{position:absolute;inset:0;pointer-events:none;z-index:0}
+.sh{position:absolute;color:var(--rose);opacity:.55;animation:drift 9s ease-in-out infinite}
+.sh.s1{width:30px;left:46%;top:50%;color:var(--lilac);animation-duration:11s}
+.sh.s2{width:46px;left:46%;top:14%;animation-delay:-3s}
+.sh.s3{width:22px;left:52%;bottom:16%;color:var(--lilac);animation-delay:-6s}
+.sh.s4,.sh.s5,.sh.s6{font:500 14px "JetBrains Mono",monospace;opacity:.35;color:var(--lilac)}
+.sh.s4{left:40%;top:30%;animation-delay:-2s}.sh.s5{right:4%;top:18%;animation-delay:-5s}.sh.s6{left:44%;bottom:5%;animation-delay:-7s}
+@keyframes drift{0%,100%{transform:translate(0,0) rotate(0)}33%{transform:translate(10px,-14px) rotate(25deg)}66%{transform:translate(-8px,8px) rotate(-15deg)}}
+@media(max-width:940px){.sh.s2,.sh.s4{display:none}}
+/* badge */
+.badge{position:absolute;right:-26px;top:-10px;width:124px;height:124px;border-radius:50%;background:var(--bg);border:1px solid var(--line);display:grid;place-items:center;z-index:2;box-shadow:0 16px 30px -16px rgba(0,0,0,.8)}
+.badge svg{position:absolute;inset:6px;width:calc(100% - 12px);animation:spin 18s linear infinite}
+.badge text{font:600 10.5px "JetBrains Mono",monospace;fill:var(--lilac);letter-spacing:1.5px}
+.badge span{font:500 22px "JetBrains Mono",monospace;color:var(--rose)}
+/* intro animation */
+.hero .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.hero .w>span{display:inline-block;transform:translateY(110%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--d)*90ms + 150ms)}
+@keyframes up{to{transform:none}}
+.fi{opacity:0;animation:fin .8s ease forwards;animation-delay:var(--fd,0s)}
+@keyframes fin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.ph .frame{clip-path:inset(100% 0 0 0 round 220px 220px 28px 28px);animation:wipe 1.3s cubic-bezier(.7,0,.2,1) .3s forwards}
+.ph .frame img{transform:scale(1.15);animation:zoom 1.8s cubic-bezier(.2,.8,.2,1) .3s forwards}
+@keyframes wipe{to{clip-path:inset(0 0 0 0 round 220px 220px 28px 28px)}}@keyframes zoom{to{transform:scale(1)}}
+.chip{opacity:0;animation:fin .7s ease 1.3s forwards,float 6s ease-in-out 2s infinite}.c2{animation-delay:1.5s,2s}
+/* heading words */
+h2 .hw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em}
+h2 .hw>span{display:inline-block;transform:translateY(105%);transition:transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d)*70ms)}
+.in h2 .hw>span,h2.in .hw>span{transform:none}
+/* skill tags stagger */
+.skc .tags span{opacity:0;transform:translateY(8px) scale(.96);transition:opacity .4s,transform .4s,background .2s,border-color .2s,color .2s;transition-delay:calc(var(--i)*45ms + 200ms)}
+.skc.in .tags span{opacity:1;transform:none}
+.tags span:hover{background:var(--rose);border-color:var(--rose);color:#fff;transition-delay:0s}
+/* timeline draw */
+.tl::before{transform-origin:top;transform:scaleY(var(--tp,0));transition:transform .2s linear}
+.job::before{transition:background .4s,box-shadow .4s}.job.in::before{background:var(--rose);box-shadow:0 0 0 6px rgba(173,110,84,.2)}
+/* project tilt */
+.pc{transform-style:preserve-3d;will-change:transform}
+.pv svg{transition:transform .6s cubic-bezier(.2,.8,.2,1)}.pc:hover .pv svg{transform:scale(1.04)}
+/* terminal */
+.term{margin-top:16px;border-radius:18px;background:#0f1112;border:1px solid var(--line);overflow:hidden}
+.tb{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);font:12px "JetBrains Mono",monospace;color:var(--dim)}
+.tb i{width:10px;height:10px;border-radius:50%;background:#2e3536}.tb i:first-child{background:var(--rose)}.tb span{margin-left:8px}
+.term pre{margin:0;padding:16px 18px 18px;font:13px/1.75 "JetBrains Mono",monospace;color:#d8cfc6;min-height:184px;white-space:pre-wrap}
+.term .k{color:var(--rose)}.term .s{color:#9fc7a0}.term .f{color:var(--lilac)}.term .c{color:var(--dim)}
+.term .caret{display:inline-block;width:.55ch;height:1.1em;background:var(--lilac);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+
+/* ---- skills motion ---- */
+#skills{position:relative;overflow:hidden}
+#skills::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(238,197,160,.16) 1px,transparent 1.4px);background-size:28px 28px;mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent);-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent);animation:dots 30s linear infinite;pointer-events:none}
+@keyframes dots{to{background-position:280px 280px}}
+#skills::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(closest-side,rgba(173,110,84,.28),transparent);left:var(--gx,60%);top:var(--gy,40%);transform:translate(-50%,-50%);transition:left .8s ease,top .8s ease;pointer-events:none}
+#skills .wrap{position:relative;z-index:1}
+.skc.rv{transform:translateY(40px) scale(.97);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1),box-shadow .3s,border-color .3s;transition-delay:calc(var(--c)*90ms),calc(var(--c)*90ms),0s,0s}
+.skc.rv.in{transform:none}
+.skc.rv.in:hover{transform:translateY(-6px);transition-delay:0s}
+.skc{isolation:isolate}
+.skc::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:conic-gradient(from var(--a,0deg),transparent 0 70%,var(--lilac) 80%,var(--rose) 90%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .4s;pointer-events:none}
+.skc:hover::after{opacity:1;animation:sweep 2.4s linear infinite}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes sweep{to{--a:360deg}}
+.sh2{display:flex;justify-content:space-between;align-items:flex-start}
+.cnt{font:400 34px/1 "Instrument Serif",serif;color:var(--dim);transition:color .3s}
+.cnt::after{content:" tools";font:500 11px Inter;color:var(--dim);margin-left:2px}
+.skc:hover .cnt{color:var(--lilac)}
+.skc .ic{transform:scale(0) rotate(-90deg);transition:transform .7s cubic-bezier(.3,1.6,.5,1);transition-delay:calc(var(--c)*90ms + 150ms)}
+.skc.in .ic{transform:none}
+.skc .ic::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid currentColor;opacity:0}
+.skc.in .ic::after{animation:ping 1.2s ease-out calc(var(--c)*90ms + 500ms) 1}
+@keyframes ping{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.8)}}
+.skc:hover .ic{animation:wob .6s ease;transition-delay:0s}
+@keyframes wob{30%{transform:rotate(-12deg) scale(1.1)}60%{transform:rotate(8deg) scale(1.05)}100%{transform:none}}
+.skc .ic svg{transition:transform .4s}.skc:hover .ic svg{transform:scale(1.1)}
+.bar{height:2px;border-radius:2px;background:var(--line);margin:-6px 0 16px;overflow:hidden}
+.bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--rose),var(--lilac));transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--c)*90ms + 300ms)}
+.skc.in .bar i{transform:scaleX(1)}
+.skc .tags span{transition-delay:calc(var(--c)*90ms + var(--i)*45ms + 450ms)}
+.skc .tags span:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion:reduce){.skc .ic,.skc.rv{transform:none}.bar i{transform:none}#skills::before{animation:none}}
+</style>
+<script>
+{
+/* ---- Edit these to update the site ---- */
+const CONFIG = {
+  available: false,                         // set true to show the badge
+  availText: "Open to backend roles · Pune",
+  resumeUrl: "Payal_Gawade_Resume.pdf",     // place the PDF next to index.html when you host
+  roles: ["Python Backend Developer","Data Engineer · ETL Pipelines","REST API Developer","PostgreSQL · Elasticsearch","AWS · Cloud Deployments","Stripe & Cashfree Integrations"]
+};
+
+const I = {
+  code:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>',
+  server:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>',
+  flow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 6c6 0 6 6 10 6M7 18c6 0 6-6 10-6"/></svg>',
+  db:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>',
+  cloud:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 8z"/></svg>',
+  plug:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></svg>'
+};
+
+
+const skills = [
+  ["Programming languages","code",["Python","SQL","JavaScript (ES6+)"]],
+  ["Backend development","server",["Django","Django REST Framework","FastAPI","Node.js","REST APIs","Webhooks"]],
+  ["Data engineering","flow",["ETL pipelines","Data transformation","Elasticsearch","Celery","Redis"]],
+  ["Databases","db",["PostgreSQL","MySQL","MongoDB","Schema design","Indexing","Query optimization"]],
+  ["Cloud & DevOps","cloud",["AWS EC2","AWS S3","AWS Amplify","Linux","SSH","Git & GitHub","GitHub Actions","CI/CD"]],
+  ["Integrations & automation","plug",["Salesforce","HubSpot","Zoho","Stripe","Cashfree","n8n","LinkedIn & GitHub APIs"]]
+];
+document.getElementById('sk').innerHTML = skills.map(([t,i,l],n)=>`<div class="skc rv" style="--c:${n}"><div class="sh2"><div class="ic">${I[i]}</div><span class="cnt" data-n="${l.length}">0</span></div><h3>${t}</h3><div class="bar"><i></i></div><div class="tags">${l.map((x,k)=>`<span style="--i:${k}">${x}</span>`).join('')}</div></div>`).join('');
+
+const jobs = [
+  {r:"Backend Developer",c:"YMG Legal",w:"Oct 2026 – Present",now:1,
+   p:["Own the company’s MongoDB database end to end — schema design, indexing, queries and data management.","Build and maintain the Node.js backend services and REST APIs that power the company’s websites.","Deploy and run every company website on AWS Amplify — builds, hosting and releases."],
+   t:["Node.js","MongoDB","REST APIs","AWS Amplify"]},
+  {r:"Python Developer",c:"Valasys Media, Pune",w:"Feb 2025 – Oct 2026",
+   p:["Built a Python ETL pipeline that collects Bombora B2B intent data, transforms it and loads it into PostgreSQL and Elasticsearch for search and analytics.","Optimized PostgreSQL queries, indexes and schemas for high-volume data; added async processing with Celery and Redis.","Integrated secure REST APIs with Salesforce, HubSpot and Zoho using token auth and role-based access control.","Built backend services in Django, DRF and FastAPI for four core modules — billing, subscriptions, credits and dashboards.","Led a 4–5 month Stripe integration: subscription, credit-based and usage-based billing with event-driven webhooks, invoicing and charge tracking."],
+   sub:{n:"FanCrew",tag:"Project at Valasys",d:"Delivered an end-to-end Cashfree payment gateway integration for this freelancing platform — orders, payment verification and webhooks — with secure REST APIs."},
+   t:["Python","Django","DRF","FastAPI","PostgreSQL","Elasticsearch","Celery","Redis","Stripe","Cashfree"]}
+];
+document.getElementById('tl').innerHTML = jobs.map(j=>`<div class="job rv"><div class="jc"><div><h3>${j.r}</h3><div class="co">${j.c}</div><div class="when">${j.w}</div>${j.now?'<span class="now">Current role</span>':''}</div><div><ul>${j.p.map(x=>`<li>${x}</li>`).join('')}</ul>${j.sub?`<div class="sub"><b>${j.sub.n}<small>${j.sub.tag}</small></b><p>${j.sub.d}</p></div>`:''}<div class="tags">${j.t.map(x=>`<span>${x}</span>`).join('')}</div></div></div></div>`).join('');
+
+/* project visuals — palette: rose #AD6E54, sand #E2B38D, cream #EEC5A0, lilac #D49A78, ink #17191A */
+const V = {
+browny:`<svg viewBox="0 0 480 340" preserveAspectRatio="xMidYMid meet" font-family="Inter,sans-serif">
+ <rect width="480" height="340" fill="#E2B38D"/><circle cx="410" cy="60" r="120" fill="#D49A78" opacity=".45"/>
+ <g transform="translate(36 40)"><rect width="254" height="262" rx="18" fill="#F6DCC3"/>
+  <text x="20" y="34" fill="#17191A" font-size="13" font-weight="600">Live orders</text><text x="234" y="34" fill="#23774a" font-size="10.5" text-anchor="end">● 3 new</text>
+  <g font-size="11"><rect x="16" y="50" width="222" height="56" rx="12" fill="#AD6E54"/><text x="30" y="73" fill="#fff" font-weight="600">Table 4</text><text x="30" y="92" fill="#F6DCC3">2× Paneer tikka · 1× Lime soda</text><text x="224" y="73" fill="#fff" text-anchor="end">₹640</text>
+  <rect x="16" y="114" width="222" height="56" rx="12" fill="#EEC5A0"/><text x="30" y="137" fill="#17191A" font-weight="600">Table 7</text><text x="30" y="156" fill="#5a4a40">1× Margherita · 2× Cold coffee</text><text x="224" y="137" fill="#8f5640" text-anchor="end">₹520</text>
+  <rect x="16" y="178" width="222" height="56" rx="12" fill="#EEC5A0"/><text x="30" y="201" fill="#17191A" font-weight="600">Table 2</text><text x="30" y="220" fill="#5a4a40">3× Masala dosa</text><text x="224" y="201" fill="#8f5640" text-anchor="end">₹390</text></g></g>
+ <g transform="translate(318 70)"><rect width="124" height="226" rx="24" fill="#17191A"/><rect x="10" y="14" width="104" height="198" rx="16" fill="#F6DCC3"/>
+  <text x="62" y="42" fill="#17191A" font-size="10" font-weight="600" text-anchor="middle">Scan to order</text>
+  <g transform="translate(32 56)"><rect width="60" height="60" rx="6" fill="#17191A"/><rect x="6" y="6" width="16" height="16" fill="#F6DCC3"/><rect x="38" y="6" width="16" height="16" fill="#F6DCC3"/><rect x="6" y="38" width="16" height="16" fill="#F6DCC3"/><rect x="28" y="28" width="8" height="8" fill="#D49A78"/><rect x="40" y="40" width="6" height="6" fill="#F6DCC3"/><rect x="48" y="30" width="6" height="6" fill="#F6DCC3"/><rect x="30" y="46" width="6" height="8" fill="#F6DCC3"/></g>
+  <rect x="22" y="134" width="80" height="24" rx="12" fill="#AD6E54"/><text x="62" y="150" fill="#fff" font-size="9.5" font-weight="600" text-anchor="middle">View menu</text>
+  <rect x="22" y="168" width="80" height="6" rx="3" fill="#E2B38D"/><rect x="22" y="180" width="56" height="6" rx="3" fill="#E2B38D"/></g>
+</svg>`,
+game:`<svg viewBox="0 0 480 340" preserveAspectRatio="xMidYMid meet">
+ <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#273231"/><stop offset=".5" stop-color="#AD6E54"/><stop offset="1" stop-color="#f0b79a"/></linearGradient></defs>
+ <rect width="480" height="340" fill="url(#sky)"/><circle cx="240" cy="168" r="46" fill="#EEC5A0" opacity=".9"/>
+ <g fill="#17191A"><rect x="20" y="96" width="44" height="110"/><rect x="70" y="120" width="36" height="86"/><rect x="112" y="76" width="30" height="130"/><rect x="340" y="86" width="38" height="120"/><rect x="384" y="112" width="44" height="94"/><rect x="434" y="70" width="36" height="136"/></g>
+ <g fill="#D49A78"><rect x="28" y="110" width="6" height="4"/><rect x="44" y="130" width="6" height="4"/><rect x="118" y="96" width="6" height="4"/><rect x="350" y="104" width="6" height="4"/><rect x="444" y="90" width="6" height="4"/><rect x="396" y="130" width="6" height="4"/></g>
+ <polygon points="0,340 480,340 290,200 190,200" fill="#17191A"/>
+ <g stroke="#E2B38D" stroke-width="2" opacity=".5"><line x1="223" y1="200" x2="160" y2="340"/><line x1="257" y1="200" x2="320" y2="340"/></g>
+ <g fill="#f5c46a"><circle cx="240" cy="236" r="5"/><circle cx="240" cy="258" r="6"/><circle cx="240" cy="284" r="7"/></g>
+ <rect x="190" y="214" width="26" height="18" rx="3" fill="#AD6E54"/><rect x="262" y="226" width="34" height="10" rx="2" fill="#EEC5A0"/><rect x="262" y="226" width="8" height="10" fill="#AD6E54"/><rect x="280" y="226" width="8" height="10" fill="#AD6E54"/>
+ <g transform="translate(228 290)"><ellipse cx="12" cy="40" rx="18" ry="5" fill="#000" opacity=".35"/><rect x="4" y="8" width="16" height="24" rx="6" fill="#D49A78"/><circle cx="12" cy="2" r="7" fill="#f2c9a5"/></g>
+ <g font-family="JetBrains Mono,monospace" font-size="11" fill="#fff"><rect x="16" y="16" width="96" height="26" rx="13" fill="rgba(23,25,26,.5)"/><text x="64" y="33" text-anchor="middle">◎ 1,240</text><rect x="368" y="16" width="96" height="26" rx="13" fill="rgba(23,25,26,.5)"/><text x="416" y="33" text-anchor="middle">★★☆ wanted</text></g>
+</svg>`,
+etl:`<svg viewBox="0 0 480 340" preserveAspectRatio="xMidYMid meet" font-family="JetBrains Mono,monospace" font-size="10.5">
+ <rect width="480" height="340" fill="#EEC5A0"/>
+ <g stroke="rgba(23,25,26,.06)">${Array.from({length:12},(_,i)=>`<line x1="${i*44}" y1="0" x2="${i*44}" y2="340"/>`).join('')}</g>
+ <g fill="none" stroke="#AD6E54" stroke-width="1.8" class="flow"><path d="M120 90 C170 90 170 170 205 170"/><path d="M120 170 H205"/><path d="M120 250 C170 250 170 170 205 170"/><path d="M285 170 C320 170 320 110 360 110"/><path d="M285 170 C320 170 320 230 360 230"/></g>
+ <g fill="#F6DCC3" stroke="rgba(23,25,26,.15)"><rect x="30" y="72" width="90" height="36" rx="10"/><rect x="30" y="152" width="90" height="36" rx="10"/><rect x="30" y="232" width="90" height="36" rx="10"/></g>
+ <rect x="360" y="90" width="98" height="40" rx="10" fill="#E2B38D"/><rect x="360" y="210" width="98" height="40" rx="10" fill="#D49A78"/>
+ <rect x="205" y="130" width="80" height="80" rx="20" fill="#17191A"/>
+ <g fill="#17191A" text-anchor="middle"><text x="75" y="94">intent feed</text><text x="75" y="174">raw JSON</text><text x="75" y="254">topics</text><text x="409" y="114">PostgreSQL</text><text x="409" y="234">Elasticsearch</text></g>
+ <text x="245" y="166" fill="#fff" text-anchor="middle" font-size="12">ETL</text><text x="245" y="184" fill="#D49A78" text-anchor="middle" font-size="9.5">workers</text>
+ <g fill="#AD6E54"><circle r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite" path="M120 90 C170 90 170 170 205 170"/></circle><circle r="3.5"><animateMotion dur="2s" begin=".5s" repeatCount="indefinite" path="M120 170 H205"/></circle><circle r="3.5"><animateMotion dur="2.6s" begin="1s" repeatCount="indefinite" path="M120 250 C170 250 170 170 205 170"/></circle></g>
+ <g fill="#273231"><circle r="3.5"><animateMotion dur="2.2s" begin=".2s" repeatCount="indefinite" path="M285 170 C320 170 320 110 360 110"/></circle><circle r="3.5"><animateMotion dur="2.2s" begin="1.2s" repeatCount="indefinite" path="M285 170 C320 170 320 230 360 230"/></circle></g>
+</svg>`,
+drip:`<svg viewBox="0 0 480 340" preserveAspectRatio="xMidYMid meet" font-family="Inter,sans-serif">
+ <rect width="480" height="340" fill="#EEC5A0"/><circle cx="400" cy="70" r="130" fill="#D49A78" opacity=".45"/><circle cx="60" cy="320" r="100" fill="#AD6E54" opacity=".2"/>
+ <g transform="translate(40 46)"><rect width="250" height="248" rx="20" fill="#F6DCC3" stroke="rgba(23,25,26,.08)"/>
+  <text x="20" y="34" fill="#17191A" font-size="13" font-weight="600">Today’s bundle</text><text x="230" y="34" fill="#8f5640" font-size="10.5" text-anchor="end">Casual · Winter</text>
+  <g><rect x="18" y="50" width="100" height="84" rx="14" fill="#E2B38D"/><path d="M48 70l14-8h12l14 8-6 12h-6v30H60V82h-6z" fill="#AD6E54"/>
+  <rect x="132" y="50" width="100" height="84" rx="14" fill="#E2B38D"/><path d="M166 64h32l4 56h-14l-6-36-6 36h-14z" fill="#17191A"/>
+  <rect x="18" y="144" width="100" height="62" rx="14" fill="#E2B38D"/><path d="M40 184c0-8 8-12 16-12h10l14 8c6 3 10 6 10 10H40z" fill="#F6DCC3" stroke="#17191A" stroke-width="1.5"/>
+  <rect x="132" y="144" width="100" height="62" rx="14" fill="#D49A78"/><text x="182" y="172" fill="#17191A" font-size="22" font-weight="600" text-anchor="middle">92%</text><text x="182" y="192" fill="#17191A" font-size="10" text-anchor="middle">match</text></g>
+  <text x="20" y="230" fill="#5a4a40" font-size="10.5">Colour harmony · fit · occasion · season</text></g>
+ <g transform="translate(312 84)" font-size="10.5"><rect width="140" height="170" rx="18" fill="#17191A"/>
+  <text x="16" y="28" fill="#EEC5A0" font-weight="600" font-size="11.5">Compatibility</text>
+  ${[['Colour',.92],['Occasion',.86],['Pattern',.78],['Fit',.9],['Season',.95]].map(([l,v],i)=>`<text x="16" y="${54+i*24}" fill="#d8c3ae">${l}</text><rect x="70" y="${46+i*24}" width="54" height="6" rx="3" fill="rgba(255,255,255,.12)"/><rect x="70" y="${46+i*24}" width="${54*v}" height="6" rx="3" fill="${i%2?'#D49A78':'#AD6E54'}"/>`).join('')}
+ </g>
+</svg>`,
+resume:`<svg viewBox="0 0 480 340" preserveAspectRatio="xMidYMid meet" font-family="Inter,sans-serif">
+ <rect width="480" height="340" fill="#E2B38D"/><circle cx="60" cy="300" r="110" fill="#D49A78" opacity=".4"/>
+ <g transform="translate(46 50)"><rect width="150" height="200" rx="14" fill="#F6DCC3"/><rect x="18" y="22" width="70" height="10" rx="5" fill="#17191A"/><g fill="#E2B38D"><rect x="18" y="46" width="114" height="6" rx="3"/><rect x="18" y="60" width="96" height="6" rx="3"/><rect x="18" y="74" width="106" height="6" rx="3"/></g>
+  <g><rect x="18" y="98" width="40" height="14" rx="7" fill="#AD6E54"/><rect x="64" y="98" width="52" height="14" rx="7" fill="#D49A78"/><rect x="18" y="118" width="58" height="14" rx="7" fill="#D49A78"/><rect x="82" y="118" width="34" height="14" rx="7" fill="#AD6E54"/></g>
+  <g fill="#E2B38D"><rect x="18" y="148" width="114" height="6" rx="3"/><rect x="18" y="162" width="80" height="6" rx="3"/></g></g>
+ <g fill="none" stroke="#17191A" stroke-width="1.6" class="flow"><path d="M196 150 H262"/></g>
+ <g transform="translate(262 60)"><rect width="176" height="180" rx="18" fill="#17191A"/>
+  <text x="18" y="30" fill="#EEC5A0" font-size="12" font-weight="600">Verification</text>
+  <g font-size="11"><circle cx="24" cy="56" r="7" fill="rgba(110,200,140,.2)"/><path d="m20.5 56 2.5 2.5 4.5-5" stroke="#7fd69c" stroke-width="1.6" fill="none"/><text x="40" y="60" fill="#EEC5A0">GitHub · Python</text>
+  <circle cx="24" cy="84" r="7" fill="rgba(110,200,140,.2)"/><path d="m20.5 84 2.5 2.5 4.5-5" stroke="#7fd69c" stroke-width="1.6" fill="none"/><text x="40" y="88" fill="#EEC5A0">LinkedIn · Role</text>
+  <circle cx="24" cy="112" r="7" fill="rgba(110,200,140,.2)"/><path d="m20.5 112 2.5 2.5 4.5-5" stroke="#7fd69c" stroke-width="1.6" fill="none"/><text x="40" y="116" fill="#EEC5A0">FastAPI</text>
+  <circle cx="24" cy="140" r="7" fill="rgba(173,110,84,.3)"/><path d="m21 137 6 6m0-6-6 6" stroke="#e89aa3" stroke-width="1.6"/><text x="40" y="144" fill="#a99a8c">Kubernetes</text></g>
+  <text x="18" y="168" fill="#D49A78" font-size="10">3 matched · 1 unmatched</text></g>
+</svg>`
+};
+
+const B = {"browny": "#E2B38D", "game": "linear-gradient(#273231 50%,#17191A 50%)", "drip": "#EEC5A0", "etl": "#EEC5A0", "resume": "#E2B38D"};
+const projects = [
+  {k:"drip",badges:[["AI · Fashion tech"],["In development"]],t:"DripCheck — AI Outfit Recommendation Platform",
+   d:"A platform that recommends complete outfits instead of single products. Users build a digital wardrobe, and a bundle engine pairs tops, bottoms, footwear and layers into outfits ranked by how well they go together.",
+   b:["Digital wardrobe with attributes — category, colour, pattern, fabric, fit, style, season and occasion","Bundle engine: generates candidate outfits, drops clashes (colour, season, pattern, formality) and scores the rest","Weighted scoring for colour harmony, occasion match, fit, pattern balance and brand cohesion","Shows a compatibility score on every bundle, and fills missing pieces from partner stores"],
+   tg:["Python","Recommendation engine","Scoring rules","REST APIs"],a:[]},
+  {k:"browny",rev:1,feat:1,badges:[["Featured","ft"],["Live","live"]],t:"Browny — Restaurant Management Platform",
+   d:"A restaurant management platform in the spirit of Petpooja, helping restaurants and cafés run day-to-day operations. Guests scan a table QR code and order from their phone — no app to install — and orders land on a live staff dashboard.",
+   b:["Menu builder with categories, veg/non-veg tags, sizes and add-ons — updates reach every table instantly","QR table ordering straight from the browser","Live order dashboard with table, items and totals","Analytics: revenue trends, orders by hour, top sellers, average order value"],
+   tg:["Backend APIs","Real-time orders","Analytics","Production"],
+   a:[["Visit live site ↗","https://browny.co.in","rose"]]},
+  {k:"etl",badges:[["Data engineering"],["Production · Valasys"]],t:"ETL Data Processing Pipeline",
+   d:"A pipeline that collects Bombora B2B intent data, reshapes and transforms it, and loads it into PostgreSQL and Elasticsearch to power search and analytics in a sales-intelligence product.",
+   b:["Async and batch processing with Celery workers and Redis queues","PostgreSQL schemas, indexes and queries tuned for high-volume data","Elasticsearch indexing for fast search"],
+   tg:["Python","PostgreSQL","Elasticsearch","Celery","Redis"],a:[]},
+  {k:"resume",rev:1,badges:[["Automation"]],t:"Automated Resume Screening System",
+   d:"An event-driven, asynchronous workflow that checks what a resume claims against the candidate’s LinkedIn and GitHub data, then reports matched and unmatched keywords.",
+   b:["FastAPI service triggered by n8n webhooks","Pulls profile data from the LinkedIn and GitHub APIs","Returns a clear matched vs. unmatched keyword report"],
+   tg:["Python","FastAPI","n8n","Webhooks","LinkedIn API","GitHub API"],a:[]},
+  {k:"game",badges:[["3D browser game"],["Live","live"]],t:"Urban Escape",
+   d:"A 3D endless runner set in a sunset city. Sprint down a three-lane boulevard, dodge traffic, barricades and roadwork, collect coins and outrun the police — right in the browser.",
+   b:["Lane switching, double jump and slide, with swipe controls on touch screens","Wanted level and police chases, power-ups, unlockable runners and a leaderboard","Runs on WebGL — no install"],
+   tg:["JavaScript","Three.js","WebGL","Game logic"],
+   a:[["Play the game ↗","https://urban-escape-game.onrender.com/","rose"]]}
+];
+document.getElementById('proj').innerHTML = projects.map(p=>`<article class="pc rv${p.feat?' feat':''}${p.rev?' rev':''}"><div class="pv" style="background:${B[p.k]}">${V[p.k]}</div><div class="pb"><div class="pk2">${p.badges.map(([x,c])=>`<span${c?` class="${c}"`:''}>${x}</span>`).join('')}</div><h3>${p.t}</h3><p>${p.d}</p><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${p.tg.map(x=>`<span>${x}</span>`).join('')}</div>${p.a.length?`<div class="pa">${p.a.map(([l,h,c])=>`<a class="btn ${c}" href="${h}" target="_blank" rel="noopener">${l}</a>`).join('')}</div>`:''}</div></article>`).join('');
+
+/* config */
+if (CONFIG.available){document.getElementById('avail').hidden=false;document.getElementById('availText').textContent=CONFIG.availText;}
+document.getElementById('resumeBtn').href = CONFIG.resumeUrl;
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+/* typing effect */
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tEl = document.getElementById('typed');
+if (!reduce){
+  let ri=0, ci=CONFIG.roles[0].length, del=true;
+  const tick=()=>{const w=CONFIG.roles[ri];
+    if(del){ci--;tEl.textContent=w.slice(0,ci);if(ci===0){del=false;ri=(ri+1)%CONFIG.roles.length;}setTimeout(tick,ci===0?350:35);}
+    else{const n=CONFIG.roles[ri];ci++;tEl.textContent=n.slice(0,ci);if(ci===n.length){del=true;setTimeout(tick,1900);}else setTimeout(tick,70);}};
+  setTimeout(tick,2200);
+}
+
+/* nav background */
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('s',scrollY>20);onScroll();addEventListener('scroll',onScroll,{passive:true});
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* spotlight on skill cards */
+document.querySelectorAll('.skc').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px');}));
+
+
+/* ---- motion ---- */
+const fine = matchMedia('(pointer:fine)').matches;
+/* hero intro: split headline into words */
+const splitWords=(el,cls,inner)=>{const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.append(t);return;}const o=document.createElement('span');o.className=cls;const i=document.createElement('span');i.textContent=t;o.append(i);f.append(o);});c.replaceWith(f);}else walk(c);});};walk(el);el.querySelectorAll('.'+cls+'>span').forEach((x,k)=>x.style.setProperty('--d',k));};
+if(!reduce){
+  splitWords(document.querySelector('.hero h1'),'w');
+  [['.hello',0],['.typed',.7],['.hero .lede',.85],['.dets',1],['.hero .cta',1.15]].forEach(([q,d])=>{const e=document.querySelector(q);if(e){e.classList.add('fi');e.style.setProperty('--fd',d+'s');}});
+  document.querySelectorAll('section h2').forEach(h=>splitWords(h,'hw'));
+  document.querySelectorAll('section h2').forEach(h=>{if(!h.closest('.rv'))io.observe(h);});
+}
+
+/* scroll: progress bar, back-to-top, timeline line */
+const prog=document.getElementById('prog'),top=document.getElementById('totop'),tl=document.getElementById('tl');
+const onS=()=>{const h=document.documentElement;const p=scrollY/(h.scrollHeight-innerHeight||1);prog.style.transform=`scaleX(${p})`;top.classList.toggle('show',scrollY>innerHeight*.8);
+  const r=tl.getBoundingClientRect();const tp=Math.min(1,Math.max(0,(innerHeight*.75-r.top)/r.height));tl.style.setProperty('--tp',tp.toFixed(3));};
+onS();addEventListener('scroll',onS,{passive:true});addEventListener('resize',onS);
+
+if(fine && !reduce){
+  /* custom cursor */
+  const cur=document.getElementById('cur');let cx=0,cy=0,tx=0,ty=0;
+  addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;cur.classList.add('on');});
+  document.addEventListener('pointerleave',()=>cur.classList.remove('on'));
+  const loop=()=>{cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;cur.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(loop);};loop();
+  document.querySelectorAll('a,button,.pc').forEach(el=>{el.addEventListener('pointerenter',()=>cur.classList.add('big'));el.addEventListener('pointerleave',()=>cur.classList.remove('big'));});
+  /* magnetic buttons */
+  document.querySelectorAll('.btn').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.25}px)`;});b.addEventListener('pointerleave',()=>b.style.transform='');});
+  /* project card tilt */
+  document.querySelectorAll('.pc').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(1400px) rotateY(${x*4}deg) rotateX(${-y*4}deg) translateY(-4px)`;});c.addEventListener('pointerleave',()=>c.style.transform='');});
+  /* photo parallax */
+  const ph=document.querySelector('.ph');addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;ph.style.transform=`translate(${x*-14}px,${y*-14}px)`;},{passive:true});
+}
+
+/* terminal typing */
+const code=[['c','# FastAPI · order webhook\n'],['k','@router'],['t','.post('],['s','"/orders/webhook"'],['t',')\n'],['k','async def '],['f','handle'],['t','(evt: Event, db=Depends(get_db)):\n    '],['k','if not '],['f','verify_signature'],['t','(evt):\n        '],['k','raise '],['f','HTTPException'],['t','(401)\n    order = '],['k','await '],['t','db.orders.get(evt.order_id)\n    '],['f','process_payment'],['t','.delay(order.id)  '],['c','# celery\n    '],['k','return '],['t','{'],['s','"status"'],['t',': '],['s','"queued"'],['t','}']];
+const pre=document.getElementById('code');
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const full=code.map(([c,t])=>c==='t'?esc(t):`<span class="${c}">${esc(t)}</span>`).join('');
+if(reduce){pre.innerHTML=full;}else{
+  let started=false;const tio=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!started){started=true;tio.disconnect();
+    let seg=0,ch=0,out='';const step=()=>{if(seg>=code.length){pre.innerHTML=out+'<span class="caret"></span>';return;}
+      const [c,t]=code[seg];ch++;const part=esc(t.slice(0,ch));const cur=c==='t'?part:`<span class="${c}">${part}</span>`;pre.innerHTML=out+cur+'<span class="caret"></span>';
+      if(ch>=t.length){out+=cur;seg++;ch=0;}setTimeout(step,t[ch-1]==='\n'?120:22);};step();}},{threshold:.4});tio.observe(pre);}
+
+
+/* skills: count-up + glow follows hovered card */
+const skSec=document.getElementById('skills');
+const cio=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;cio.unobserve(en.target);const el=en.target.querySelector('.cnt');const n=+el.dataset.n;const d=+getComputedStyle(en.target).getPropertyValue('--c')||0;
+  if(reduce){el.textContent=n;return;}setTimeout(()=>{let k=0;const t=setInterval(()=>{el.textContent=++k;if(k>=n)clearInterval(t);},70);},d*90+500);}),{threshold:.2});
+document.querySelectorAll('.skc').forEach(c=>{cio.observe(c);c.addEventListener('pointerenter',()=>{const r=c.getBoundingClientRect(),p=skSec.getBoundingClientRect();skSec.style.setProperty('--gx',(r.left+r.width/2-p.left)+'px');skSec.style.setProperty('--gy',(r.top+r.height/2-p.top)+'px');});});
+
+/* copy email */
+document.getElementById('copyBtn').addEventListener('click',async()=>{const m=document.getElementById('copyMsg');try{await navigator.clipboard.writeText('payalgawade62@gmail.com');m.textContent='Email copied.';}catch(_){m.textContent='payalgawade62@gmail.com';}});
+}
+</script>
+</body>
+</html>
